@@ -7,6 +7,7 @@ In order to install anything onto the Flip2, you're going to need a few things.
 [Aurora Store (GPlay Alternative)](https://f-droid.org/packages/com.aurora.store/)
 [MicroG](https://microg.org/)
 [Android Auto For MicroG](https://github.com/sn-00-x/aa4mg)
+[MK Meta](https://www.mediafire.com/file/7i5kcbdpnj17vky/MTKMETAUtilityV52.rar)
 
 # Install Details
 
