@@ -5,10 +5,12 @@ In order to install anything onto the Flip2, you're going to need a few things.
 USE ONE OF THE NS FILES. I PREFER THE MAGISK BOOT IMG.
 [NS Magisk 2.5 boot.img](https://scottn.us/downloads/neutron.img) 
 [NS Recovery.img](https://scottn.us/downloads/recovery2.img)
-[MK MetaMask](https://xdaforums.com/attachments/mtkmetautility-v44-xda-zip.5667587/)
 [Aurora Store (GPlay Alternative)](https://f-droid.org/packages/com.aurora.store/)
 [MicroG](https://microg.org/)
 [Android Auto For MicroG](https://github.com/sn-00-x/aa4mg)
+
+sidenote, i'll be absolutely fucking honest. i hate mtk meta. i think the way the dev is making it run is like a game of cat and mouse. Don't get me wrong, I love the work. It makes this useful, but I don't feel like updating this with the info 24/7. The whole "expiring" thing is sketch asf, but it works.
+[Android Utility (MTK Meta)](https://xdaforums.com/t/tool-android-utility-tool-version-106-auth-bypass-mtk-unlocking-factory-reset-and-much-more.4589619/)
 
 
 # Install Details
