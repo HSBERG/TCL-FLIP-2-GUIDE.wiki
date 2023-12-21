@@ -9,4 +9,7 @@ I, nor NeutronScott or others are responsible for anything that goes wrong with 
 ## Step 1 - Fastboot
 ## Step 2 - Flashing
 ## Step 3 - Setup
-### Onto the next page
+
+## Installation Q/As
+
+[Onto the next page](https://github.com/HSBERG/TCL-FLIP-2-GUIDE/wiki/Post%E2%80%90Install-steps)
