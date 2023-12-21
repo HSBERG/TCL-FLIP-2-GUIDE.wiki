@@ -23,16 +23,18 @@ Allow hotspot: `settings put global hotspot_entitlement_check_mode 0`
 ## Logging
 Disable Write Protect: `/vendor/bin/write_protect 0`
 
-`dumpsys package log a on
-dumpsys package log DEBUG_LOGGING on
-dumpsys package log ENABLE_TRACE on`
+`dumpsys package log a on`
+
+`dumpsys package log DEBUG_LOGGING on`
+
+`dumpsys package log ENABLE_TRACE on`
 
 (I don't know what this is for, personally, but feel free to use it.
 
 ### Creating the vMouse manually (Not Preferred) (credit to @NeutronScott)
-`Gflip6_TF:/ $ su
+`Gflip6_TF:/ $ su`
 
-Gflip6_TF:/ # PATH=$(magisk --path)/.magisk/busybox:$PATH
+`Gflip6_TF:/ # PATH=$(magisk --path)/.magisk/busybox:$PATH`
 
 `Gflip6_TF:/ # mkdir -p /data/adb/modules/mymodule && cd $_`
 
