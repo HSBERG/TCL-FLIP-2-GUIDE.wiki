@@ -1,13 +1,20 @@
 # Pre-Reqs:
 In order to install anything onto the Flip2, you're going to need a few things.
 
-## Files
+## Files (Manual)
 USE ONE OF THE NS FILES. I PREFER THE MAGISK BOOT IMG.
+
 [NS Magisk 2.5 boot.img](https://scottn.us/downloads/neutron.img) 
+
 [NS Recovery.img](https://scottn.us/downloads/recovery2.img)
+
 [Aurora Store (GPlay Alternative)](https://f-droid.org/packages/com.aurora.store/)
+
 [MicroG](https://microg.org/)
+
 [Android Auto For MicroG](https://github.com/sn-00-x/aa4mg)
+
+You can also download my precompiled zip with the resources within it.
 
 # Install Details
 
