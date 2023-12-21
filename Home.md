@@ -11,3 +11,5 @@ Finding APK unlock: Apps4Flip-Admin ([forum post](https://forums.apps4flip.com/d
    * boot.img with Magisk: Biden2020prez & EnriqueMcquade
    * Fastboot method & using Magisk's overlay.d: darth
    * NeutronScott for the original guide and coding!
+
+[Onto the Next Page](https://github.com/HSBERG/TCL-FLIP-2-GUIDE/wiki/Installation-Steps)
