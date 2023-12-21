@@ -1,22 +1,32 @@
 ## Secret Codes
-Enable adb: *#*#DEBUG#*#* (*#*#33284#*#*)
-Launcher list all apps: *#*#217703#*#*
-barometer calibration: *#*#1013#*#*
-carrier choose: *#*#22384#*#*
-testing settings *#*#73884647#*#* (Does something, not sure what)
-Enable APN editing: *#*#9663223#*#*
+Enable adb: `*#*#DEBUG#*#* (*#*#33284#*#*)`
+
+Launcher list all apps: `*#*#217703#*#*`
+
+barometer calibration: `*#*#1013#*#*`
+
+carrier choose: `*#*#22384#*#*`
+
+testing settings `*#*#73884647#*#*` (Does something, not sure what)
+
+Enable APN editing: `*#*#9663223#*#*`
 
 ## Settings
-Enable PackageManager: resetprop -n ro.vendor.tct.endurance true
-Enable virtual mouse (Without Magisk Module): settings put system keyboard_pointer_enable 1
-Enable developer mode: settings put global development_settings_enabled 1
-Allow hotspot: settings put global hotspot_entitlement_check_mode 0
+Enable PackageManager: `resetprop -n ro.vendor.tct.endurance true`
+
+Enable virtual mouse (Without Magisk Module): `settings put system keyboard_pointer_enable 1`
+
+Enable developer mode: `settings put global development_settings_enabled 1`
+
+Allow hotspot: `settings put global hotspot_entitlement_check_mode 0`
 
 ## Logging
-Disable Write Protect: /vendor/bin/write_protect 0 
+Disable Write Protect: `/vendor/bin/write_protect 0`
+
 `dumpsys package log a on
 dumpsys package log DEBUG_LOGGING on
 dumpsys package log ENABLE_TRACE on`
+
 (I don't know what this is for, personally, but feel free to use it.
 
 ### Creating the vMouse manually (Not Preferred) (credit to @NeutronScott)
