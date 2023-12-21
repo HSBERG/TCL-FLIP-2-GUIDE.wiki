@@ -10,6 +10,8 @@ In order to install anything onto the Flip2, you're going to need a few things.
 
 # Install Details
 
+You will need android ADB tools. You can either [directly download them here](https://developer.android.com/studio/releases/platform-tools), or [download android studio which is more convenient but takes up more space.](https://developer.android.com/studio)
+
 ### What is NeutronScott Magisk? 
 NS Magisk is the magisk img that runs in the background to allow magisk root access. It is required in order to make magisk work correctly.
 
