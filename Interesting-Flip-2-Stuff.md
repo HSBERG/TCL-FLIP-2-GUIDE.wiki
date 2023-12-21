@@ -31,13 +31,21 @@ dumpsys package log ENABLE_TRACE on`
 
 ### Creating the vMouse manually (Not Preferred) (credit to @NeutronScott)
 `Gflip6_TF:/ $ su
+
 Gflip6_TF:/ # PATH=$(magisk --path)/.magisk/busybox:$PATH
-Gflip6_TF:/ # mkdir -p /data/adb/modules/mymodule && cd $_
-Gflip6_TF:/data/adb/modules/mymodule # vi module.prop
-Gflip6_TF:/data/adb/modules/mymodule # mkdir -p system/usr/keylayout && cd $_
-Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # cp /system/usr/keylayout/mtk-kpd.kl .
-Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # cp /system/usr/keylayout/matrix-keypad.kl .
-Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # vi matrix-keypad.kl
-The contents of module.prop is described in the [Magisk Developer Guide](https://topjohnwu.github.io/Magisk/guides.html#moduleprop)`
+
+`Gflip6_TF:/ # mkdir -p /data/adb/modules/mymodule && cd $_`
+
+`Gflip6_TF:/data/adb/modules/mymodule # vi module.prop`
+
+`Gflip6_TF:/data/adb/modules/mymodule # mkdir -p system/usr/keylayout && cd $_`
+
+`Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # cp /system/usr/keylayout/mtk-kpd.kl .`
+
+`Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # cp /system/usr/keylayout/matrix-keypad.kl .`
+
+`Gflip6_TF:/data/adb/modules/mymodule/system/usr/keylayout # vi matrix-keypad.kl`
+
+`The contents of module.prop is described in the [Magisk Developer Guide](https://topjohnwu.github.io/Magisk/guides.html#moduleprop)`
 
 "I replaced key 138 FAVORITE_CONTACTS with key 138 FOCUS which disables the built-in function of the * key. (You can also change QUICK_DIAL in mtk-kpd.kl but I wouldn't touch the volume/power key!) Now that it does nothing we can assign it a function with an accessibility app."
