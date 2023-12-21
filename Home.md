@@ -4,7 +4,7 @@ I am a senior in high school, living it out deciding between two colleges. I lov
 
 # Support / Questions
 I'll be absolutely honest. I am NOT a good source to answer technical questions. I just tinker around until I either brick it or fix it. In the wise words of NeutronScott:
-"I'd ask the folks on the App4Flip forum: [Alcatel TCL Flip 2 (T408DL)](https://forums.apps4flip.com/d/596-alcatel-tcl-flip-2-t408dl). I've mostly quit this already, for now"
+"I'd ask the folks on the App4Flip forum: [Alcatel TCL Flip 2 (T408DL)](https://forums.apps4flip.com/d/596-alcatel-tcl-flip-2-t408dl)."
 
 # Credits
 Finding APK unlock: Apps4Flip-Admin ([forum post](https://forums.apps4flip.com/d/596-alcatel-tcl-flip-2-t408dl/84))
