@@ -10,4 +10,5 @@ This stage, we install Magisk proper, Aurora Store, and vMouse. If you do not wa
 ## Post-Install Q/As
 
 
-### Onto the Next Page
+[Onto the Next Page](https://github.com/HSBERG/TCL-FLIP-2-GUIDE/wiki/MicroG-Installation)
+[Skip to the interesting flip 2 stuff](https://github.com/HSBERG/TCL-FLIP-2-GUIDE/wiki/Interesting-Flip-2-Stuff)
