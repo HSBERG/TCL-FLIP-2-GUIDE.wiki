@@ -19,6 +19,9 @@ NS Magisk is the magisk img that runs in the background to allow magisk root acc
 ### What is NeutronScott Recovery?
 NS Recovery is the file recovery file that gives users access to root, and to allow magisk to function properly.
 
+### What is MK Meta?
+Absolutely honest, I don't know. It just allows you access to fastboot on the flip2.
+
 ## Why Aurora Store?
 Personally, I prefer Aurora over other google play front ends. Being able to spoof my device model fixes many problems I have faced getting apps onto the device.
 
