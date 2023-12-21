@@ -9,7 +9,6 @@ I, nor NeutronScott or others are responsible for anything that goes wrong with 
 First off, you're going to need to enable ADB. That is done by entering `*#*#33284#*#*`. Once you have entered that and ADB is enabled, we can start the fastboot.
 
 ## Step 1 - Fastboot
-Access your MK Meta mask directory. From here, either open a terminal/command prompt by opening the app itself, or right click open in terminal.
 
 ## Step 2 - Flashing
 ## Step 3 - Setup
