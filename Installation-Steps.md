@@ -10,8 +10,42 @@ First off, you're going to need to enable ADB. That is done by entering `*#*#332
 
 ## Step 1 - Fastboot
 
+Download my pre-reqs, or download them manually
+.
+Download either neutronscott recovery, or magisk and insert it in the ADB Directory
+
+Download the VB Meta files + AutoBooter and put them in your ADB directory
+
+Install the fasboot (mtk) drivers and reboot
+
+
 ## Step 2 - Flashing
+
+Turn off and plug in your flip 2
+
+Open the Auto Booter by opening a terminal and running it by dragging the file over. In this case, I am using `./mtkfastboot.exe`
+
+Open your instance of ADB and wait until the Auto Booter connects and puts your device onto the Fast Boot screen.
+
+In adb type `fastboot flashing unlock`
+
+Next, press the `Vol +Up` key to unlock the bootloader
+
+Now that your bootloader is unlocked, you need to run these commands 
+
+`fastboot flash --disable-verity --disable-verification vbmeta vbmeta.bin`
+
+`fastboot flash --disable-verity --disable-verification vbmeta_system vbmeta_system.bin`
+
+`fastboot flash --disable-verity --disable-verification vbmeta_vendor vbmeta_vendor.bin`
+
+### Now that you have access to the device fully, you will be able to flash the neutronscott images.
+
+Run `fastboot flash boot [your ns image].bin
+
 ## Step 3 - Setup
+
+
 
 ## Installation Q/As
 
