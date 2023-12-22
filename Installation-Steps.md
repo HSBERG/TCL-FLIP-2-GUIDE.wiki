@@ -41,7 +41,7 @@ Now that your bootloader is unlocked, you need to run these commands
 
 ### Now that you have access to the device fully, you will be able to flash the neutronscott images.
 
-Run `fastboot flash boot [your ns image].bin
+Run `fastboot flash boot [your ns image].bin`
 
 ## Step 3 - Setup
 
