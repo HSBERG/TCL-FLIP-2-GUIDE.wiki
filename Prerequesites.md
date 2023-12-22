@@ -6,13 +6,6 @@ I highly recommend using the ones provided in the repo, however, I do provide li
 
 
 
-
-
-
-
-
-You can also download my precompiled zip with the resources within it.
-
 # Install Details
 
 You will need android ADB tools. You can either [directly download them here](https://developer.android.com/studio/releases/platform-tools), or [download android studio which is more convenient but takes up more space.](https://developer.android.com/studio)
