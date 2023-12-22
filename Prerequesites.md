@@ -2,7 +2,7 @@
 In order to install anything onto the Flip2, you're going to need a few things.
 
 
-
+I highly recommend using the ones provided in the repo, however, I do provide links to downloads for those who don't trust aha.
 
 
 
