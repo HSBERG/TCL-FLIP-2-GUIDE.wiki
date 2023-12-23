@@ -5,7 +5,7 @@ First off, you're going to need to enable ADB. That is done by entering `*#*#332
 
 ## Step 1 - Fastboot
 
-Download my pre-reqs, or download them manually
+Download the Pre-Reqs.
 .
 Download either neutronscott recovery, or magisk and insert it in the ADB Directory
 
