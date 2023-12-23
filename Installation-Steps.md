@@ -52,8 +52,18 @@ Done!
 
 12. Setup your device like normal
 
+13. You need to re-enable debugging by running `*#*#33284#*#*
+
+## Step 4 - Making the Magisk Stub show up (Aurora Store)
+
+14. For good measure, restart your phone.
+
+15. Run `*#*#217703*#*#`
+
+16. Run the magisk stub & download/install
 
 
-## Installation Q/As
+You are now totally done! You can stop here if you wish
+
 
 [Onto the next page](https://github.com/HSBERG/TCL-FLIP-2-GUIDE/wiki/Post%E2%80%90Install-steps)
