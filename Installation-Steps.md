@@ -16,29 +16,41 @@ Install the fasboot (mtk) drivers and reboot
 
 ## Step 2 - Flashing
 
-Turn off and plug in your flip 2
+1. Turn off your flip 2
 
-Open the Auto Booter by opening a terminal and running it by dragging the file over. In this case, I am using `./mtkfastboot.exe`
+2. Open the Auto Booter by opening a terminal and running it by dragging the file over. In this case, I am using `./mtkfastboot.exe`
 
-Open your instance of ADB and wait until the Auto Booter connects and puts your device onto the Fast Boot screen.
+3. Plug your phone in.
 
-In adb type `fastboot flashing unlock`
+###Some transparency here, my Razer Blade 14" 2021 refused to work with the autobooter, and I cannot explain why. I resorted to an old intel-based laptop and it seemed to have worked. If someone else (AMD) has experienced this, please let me know! Otherwise, it was likely a fluke on my end.
 
-Next, press the `Vol +Up` key to unlock the bootloader
+Once your phone is in fastboot mode, your screen will read `=> FASTBOOT mode...`
+
+4. Open your instance of ADB and wait until the Auto Booter connects and puts your device onto the Fast Boot screen.
+
+5. In your command/terminal instance, run `fastboot flashing unlock`
+
+6. Next, press the `Vol +Up` key to unlock the bootloader
 
 Now that your bootloader is unlocked, you need to run these commands 
 
-`fastboot flash --disable-verity --disable-verification vbmeta vbmeta.bin`
+7. `fastboot flash --disable-verity --disable-verification vbmeta vbmeta.bin`
 
-`fastboot flash --disable-verity --disable-verification vbmeta_system vbmeta_system.bin`
+8. `fastboot flash --disable-verity --disable-verification vbmeta_system vbmeta_system.bin`
 
-`fastboot flash --disable-verity --disable-verification vbmeta_vendor vbmeta_vendor.bin`
+9. `fastboot flash --disable-verity --disable-verification vbmeta_vendor vbmeta_vendor.bin`
 
 ### Now that you have access to the device fully, you will be able to flash the neutronscott images.
 
-Run `fastboot flash boot [your ns image].bin`
+10. Run `fastboot flash boot [your ns image].`
+
+11. run `fastboot reboot`
+
+Done!
 
 ## Step 3 - Setup
+
+12. Setup your device like normal
 
 
 
