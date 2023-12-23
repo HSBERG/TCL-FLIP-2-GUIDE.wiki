@@ -54,8 +54,6 @@ Done!
 
 13. You need to re-enable debugging by running `*#*#33284#*#*
 
-## Step 4 - Making the Magisk Stub show up (Aurora Store)
-
 14. For good measure, restart your phone.
 
 15. Run `*#*#217703*#*#`
