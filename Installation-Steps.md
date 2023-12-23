@@ -62,7 +62,9 @@ Done!
 
 17. Restart your phone (again)
 
-18. Do a direct installation of Magisk through the app. When it says `ramdisk yes` you're good to go!! Congrats!
+18. Update Magisk by hitting `dpad down` and hitting confirm.
+
+19. Do a direct installation of Magisk through the app. When it says `ramdisk yes` you're good to go!! Congrats!
 
 
 You are now totally done! You can stop here if you wish
