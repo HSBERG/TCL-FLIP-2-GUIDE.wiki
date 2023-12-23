@@ -14,7 +14,7 @@ You will need android ADB tools. You can either [directly download them here](ht
 [NS Magisk 2.5 boot.img](https://scottn.us/downloads/neutron.img) is the code modification that is flashed to allow installations of apks. This is good for barebones installations
 
 ### What is NeutronScott Recovery?
-[NS Recovery.img](https://scottn.us/downloads/recovery2.img) is the updated version of the previous file. It adds the following utilities: su, busybox, e2fsck, tune2fs, dmctl, lpp. I'll be honest, I don't know what they do but likely it's beneficial. I'm sure there's a minute storage difference, but oh well. 
+[NS Recovery.img](https://scottn.us/downloads/recovery2.img) is the recovery image. You likely won't need it. It adds the following utilities: su, busybox, e2fsck, tune2fs, dmctl, lpp. I'll be honest, I don't know what they do but likely it's beneficial. I'm sure there's a minute storage difference, but oh well. 
 
 ### What is MTKFastboot?
 MTK Flashboot is the software that puts the device into fastboot mode. Not much more to say here.
