@@ -24,6 +24,8 @@ Install the fasboot (mtk) drivers and reboot
 
 ###Some transparency here, my Razer Blade 14" 2021 refused to work with the autobooter, and I cannot explain why. I resorted to an old intel-based laptop and it seemed to have worked. If someone else (AMD) has experienced this, please let me know! Otherwise, it was likely a fluke on my end.
 
+### Later me here: this is an issue with ALL Ryzen-based devices. fuck me, right?
+
 Once your phone is in fastboot mode, your screen will read `=> FASTBOOT mode...`
 
 4. Open your instance of ADB and wait until the Auto Booter connects and puts your device onto the Fast Boot screen.
