@@ -24,7 +24,7 @@ Install the fasboot (mtk) drivers and reboot
 
 ###Some transparency here, my Razer Blade 14" 2021 refused to work with the autobooter, and I cannot explain why. I resorted to an old intel-based laptop and it seemed to have worked. If someone else (AMD) has experienced this, please let me know! Otherwise, it was likely a fluke on my end.
 
-### Later me here: this is an issue with ALL Ryzen-based devices. fuck me, right?
+### Later me here: this is an issue with ALL Ryzen-based devices. You can try [this fix](https://www.reddit.com/r/Amd/comments/lm9y4a/fix_for_android_fastboot_issues_on_ryzen_based_pcs/) however that didn't work for me. I also tried [this](https://github.com/Spectre-hidN/Fastboot_fix_for_amd), yet again, that didn't work.
 
 Once your phone is in fastboot mode, your screen will read `=> FASTBOOT mode...`
 
