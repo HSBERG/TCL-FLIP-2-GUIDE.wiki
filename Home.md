@@ -1,6 +1,6 @@
 # The Updated TCL Flip 2 Wiki Project
 To give a little "about me,"
-I am a senior in high school, living it out deciding between two colleges. I love the idea of deconnect to reconnect however realized many apps have become too convenient and are necessary. My job uses UKG for scheduling, and my bank requires an app on the go and their site sucks for mobile usage. I forked this project mainly to upload guides and other convenient resources I have compiled for the flip 2.
+I am a senior in high school, living it out going for a media and music degree lol (KUTZTOWN RAAAAGH). I love the idea of deconnect to reconnect however realized many apps have become too convenient and are necessary. My job uses UKG for scheduling, and my bank requires an app on the go and their site sucks for mobile usage. I forked this project mainly to upload guides and other convenient resources I have compiled for the flip 2.
 
 # Support / Questions
 I'll be absolutely honest. I am NOT a good source to answer technical questions. I just tinker around until I either brick it or fix it. In the wise words of NeutronScott:
