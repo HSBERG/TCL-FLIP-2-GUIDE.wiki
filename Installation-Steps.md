@@ -26,6 +26,8 @@ Install the fasboot (mtk) drivers and reboot
 
 ### Later me here: this is an issue with ALL Ryzen-based devices. You can try [this fix](https://www.reddit.com/r/Amd/comments/lm9y4a/fix_for_android_fastboot_issues_on_ryzen_based_pcs/) however that didn't work for me. I also tried [this](https://github.com/Spectre-hidN/Fastboot_fix_for_amd), yet again, that didn't work.
 
+###Even later me here: more in-depth research has introduced another theory; this is a USB 3.0 issue. If you have a 2.0 hub, a USB extender that's 2.0, or something else that's 2.0, this likely will work. 
+
 Once your phone is in fastboot mode, your screen will read `=> FASTBOOT mode...`
 
 4. Open your instance of ADB and wait until the Auto Booter connects and puts your device onto the Fast Boot screen.
